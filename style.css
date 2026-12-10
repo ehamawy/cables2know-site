@@ -170,3 +170,8 @@ h2 {
     margin-top: var(--gutter);
     margin-bottom: var(--space);
 }
+@media (max-width: 60em) {
+    body {
+        --main-color: red;
+    }
+}
