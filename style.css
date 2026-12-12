@@ -171,7 +171,10 @@ h2 {
     margin-bottom: var(--space);
 }
 @media (max-width: 60em) {
-    body {
-        --main-color: red;
+    .threecolumnlayout {
+        flex-direction: column;
+    }
+    .navbar, .main, .extra {
+        width: auto;
     }
 }
