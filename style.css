@@ -184,4 +184,14 @@ figure {
     .navbar, .main, .extra {
         width: auto;
     }
+    .extra {
+        order: -1;
+        display: flex;
+        gap: 1rem;
+    }
+    .extra figure {
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+    }
 }
