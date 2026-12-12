@@ -141,6 +141,10 @@ body {
 .extra h3 {
     margin-bottom: var(--gutter);
 }
+figcaption {
+    margin-bottom: var(--gutter);
+    font-weight: bold;
+}
 .footer {
     background-color: var(--footer-color);
     padding: var(--space) var(--gutter);
