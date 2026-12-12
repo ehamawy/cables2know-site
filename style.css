@@ -124,7 +124,7 @@ body {
 }
 .main {
     padding: var(--gutter);
-    width: 50%;
+    flex: 1;
     background-color: var(--main-color);
 }
 .main p {
