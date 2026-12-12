@@ -276,3 +276,30 @@ figure {
         outline-offset: 2px;
     }
 }
+/* PRINTINGGGGG */
+@media print {
+    @page {
+        size: letter;
+        margin: 0.5in;
+    }
+    :root {
+        --header-color: #ffffff;
+        --navbar-color: #ffffff;
+        --extra-color: #ffffff;
+        --main-color: #ffffff;
+        --footer-color: #ffffff;
+        --text-color: #000000;
+        --link-color: #000000;
+        --footer-text-color: #000000;
+    }
+    body {
+        font-size: 10pt;
+    }
+    .extra img, .cable_grid img {
+        max-height: 2in;
+        width: auto;
+    }
+    .logo {
+        filter: invert(1);
+    }
+}
