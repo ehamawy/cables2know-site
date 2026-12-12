@@ -143,6 +143,19 @@ body {
 .extra h3 {
     margin-bottom: var(--gutter);
 }
+/* grid 4 mystery cables*/
+.cable_grid {
+    list-style-type: none;
+    padding: 0px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    gap: var(--space);
+}
+.cable_grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 figcaption {
     margin-bottom: var(--gutter);
     font-weight: bold;
