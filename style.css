@@ -33,7 +33,8 @@
     --footer-text-color: #cccccc;
 }
 a {
-  text-decoration: none;
+    text-decoration: none;
+    color: var(--link-color);
 }
 body {
     margin: 0px;
