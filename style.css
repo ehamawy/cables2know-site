@@ -20,6 +20,7 @@
     --small-space: 0.5rem;
     --space: 0.75rem;
     --gutter: 1.5rem;
+    --header-height: 3.5rem;
 
     --header-color: #101418;
     --navbar-color: #101418;
@@ -189,6 +190,9 @@ figure {
             clip-path: inset(50%);
             white-space: nowrap;
 }
+.hamburger_button, .sidebar_toggle {
+    display: none;
+}
 @media (max-width: 60em) {
     .threecolumnlayout {
         flex-direction: column;
@@ -205,5 +209,56 @@ figure {
         flex: 1;
         min-width: 0;
         margin: 0;
+    }
+    .header {
+        height: var(--header-height);
+        justify-content: flex-start;
+        gap: var(--space);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+    }
+    .header_links {
+        display: none;
+    }
+    .sidebar_toggle {
+        display: block;
+    }
+    .hamburger_button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        font-size: 1.5rem;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .hamburger_icon {
+        display: block;
+        width: 2rem;
+        height: 2rem;
+        fill: var(--text-color);
+    }
+    .hamburger_button:hover .hamburger_icon {
+        fill: var(--link-color);
+    }
+    .navbar {
+        display: none;
+    }
+    body:has(#sidebar_toggle:checked) .navbar {
+        display: block;
+        position: fixed;
+        top: var(--header-height);
+        bottom: 0px;
+        left: 0px;
+        right: 0px;
+        overflow-y: auto; /* makes scrollable*/
+        z-index: 10;
+    }
+    /* from w3schools, makes hamburger button highlightable with keyboard*/
+    body:has(#sidebar_toggle:focus-visible) .hamburger_button {
+        outline: 2px solid var(--link-color);
+        outline-offset: 2px;
     }
 }

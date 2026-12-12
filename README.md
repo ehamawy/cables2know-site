@@ -14,3 +14,5 @@ It is a website to teach readers about various kinds of cables and chargers, wha
 This project is licensed under GNU GPLv3. See `./LICENSE.txt` for more info.
 
 Roboto font is licensed under SIL OFLv1.1. See `./fonts/LICENSE.txt` for more info.
+
+The Menu icon from Google's Material 3.0 set is licensed under Apache 2.0. See `./images/material_3_icons_license.txt` for more info.
