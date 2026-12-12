@@ -170,6 +170,9 @@ h2 {
     margin-top: var(--gutter);
     margin-bottom: var(--space);
 }
+figure {
+    margin: 0;
+}
 @media (max-width: 60em) {
     .threecolumnlayout {
         flex-direction: column;
